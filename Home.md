@@ -9,6 +9,8 @@ Welcome to the me wiki!
 * Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake
 
 ## Mobile Computing
+* Improve MotoACTV to use as a smartwatch.
+* Put open webOS on MotoACTV
 
 ### webOS
 * Integrate SmartThings
@@ -18,5 +20,6 @@ Welcome to the me wiki!
 * Whatsapp Synergy service (move MojoWhatsapp to service)
 * Better Google Voice Synergy integration
  * Support 2-step auth...
+* Directed SmartStart app
 
 
