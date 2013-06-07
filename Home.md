@@ -17,12 +17,11 @@ Welcome to the me wiki!
 * "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.)
  * MotoACTV support
  * MetaWatch support
-* Bluetooth OBEX Push app
+* [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
 * Linphone Synergy service (move Linphone app to service)
 * Whatsapp Synergy service (move MojoWhatsapp to service)
 * Better Google Voice Synergy integration
  * Support 2-step auth...
-* Directed SmartStart app
-* Tangram SmartDot
-
+* [Directed SmartStart app](https://github.com/dkirker/directed-smartstart)
+* [Tangram SmartDot](https://github.com/dkirker/Enyo-SmartDot)
 
