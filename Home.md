@@ -14,7 +14,7 @@ Welcome to the me wiki!
 
 ### webOS
 * Integrate SmartThings
-* "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.)
+* "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.) - [Chronos](https://github.com/dkirker/Chronos)
  * MotoACTV support
  * MetaWatch support
 * [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
