@@ -25,4 +25,6 @@ Welcome to the me wiki!
 * [Directed SmartStart app](https://github.com/dkirker/directed-smartstart)
 * [Tangram SmartDot](https://github.com/dkirker/Enyo-SmartDot)
 * app.net support in Project Macaw
-
+* CalDAV and [CardDAV](https://github.com/dkirker/webos-carddav) support
+* Add write support to [Synergy Milk](https://github.com/dkirker/SynergyMilk)
+* Port [Journey](https://github.com/dkirker/Journey) Path client to webOS
