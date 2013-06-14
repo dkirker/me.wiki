@@ -29,3 +29,4 @@ Welcome to the me wiki!
 * Add write support to [Synergy Milk](https://github.com/dkirker/SynergyMilk)
 * Port [Journey](https://github.com/dkirker/Journey) Path client to webOS
 * Read and write [Instagram client](https://github.com/dkirker/instagrio)
+* Camera from the lock screen
