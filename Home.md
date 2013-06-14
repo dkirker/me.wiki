@@ -30,3 +30,4 @@ Welcome to the me wiki!
 * Port [Journey](https://github.com/dkirker/Journey) Path client to webOS
 * Read and write [Instagram client](https://github.com/dkirker/instagrio)
 * Camera from the lock screen
+* Integration of the new Google Hangouts into Synergy
