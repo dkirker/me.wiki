@@ -31,3 +31,4 @@ Welcome to the me wiki!
 * Read and write [Instagram client](https://github.com/dkirker/instagrio)
 * Camera from the lock screen
 * Integration of the new Google Hangouts into Synergy
+* [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
