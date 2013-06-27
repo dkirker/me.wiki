@@ -11,6 +11,9 @@ Welcome to the me wiki!
 ## Mobile Computing
 * Improve MotoACTV to use as a smartwatch.
 * Put open webOS on MotoACTV
+* Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
+ * Possible names
+  * MoonDust
 
 ### webOS
 * Integrate SmartThings
