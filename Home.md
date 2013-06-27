@@ -10,6 +10,9 @@ Welcome to the me wiki!
 
 ## Mobile Computing
 * Improve MotoACTV to use as a smartwatch.
+ * AOSP [Device](https://github.com/dkirker/android_device_motorola_G2)
+ * AOSP [Vendor](https://github.com/dkirker/android_vendor_motorola_G2)
+ * [MotoACTV source](http://sourceforge.net/motorola/motoactv/home/Home/)
 * Put open webOS on MotoACTV
 * Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
  * Possible names
