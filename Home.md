@@ -21,7 +21,7 @@ Welcome to the me wiki!
  * MotoACTV support
  * MetaWatch support
 * [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
-* Linphone Synergy service (move Linphone app to service)
+* [Linphone Synergy service](https://github.com/webos-internals/linphone) (move Linphone app to service)
 * Whatsapp Synergy service (move MojoWhatsapp to service)
 * Better Google Voice Synergy integration
  * Support 2-step auth...
