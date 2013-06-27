@@ -13,7 +13,7 @@ Welcome to the me wiki!
 * Put open webOS on MotoACTV
 * Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
  * Possible names
-  * MoonDust
+   * MoonDust
 
 ### webOS
 * Integrate SmartThings
