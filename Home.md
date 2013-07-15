@@ -8,6 +8,7 @@ Welcome to the me wiki!
 ## Home Automation
 * Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake
 * BLE presence sensor -> voice recognition computer -> unlock Lockitron
+* [Google TV](https://code.google.com/p/google-tv-remote/) node.js module
 
 ## Mobile Computing
 * Improve MotoACTV to use as a smartwatch.
