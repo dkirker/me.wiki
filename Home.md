@@ -42,3 +42,5 @@ Welcome to the me wiki!
 * Integration of the new Google Hangouts into Synergy
 * [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
 * freeTether persistence support: freetether will launch a dashboard window when exiting instead of disconnecting tethering.
+* Fix Package Tracker. FedEx does not work.
+  * Seems possible to get JSON data from https://www.fedex.com/trackingCal/track
