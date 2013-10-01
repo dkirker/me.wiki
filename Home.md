@@ -46,3 +46,4 @@ Welcome to the me wiki!
 * Fix Package Tracker. FedEx does not work.
   * Seems possible to get JSON data from https://www.fedex.com/trackingCal/track (This is done. Adding to github.)
 * Add support for /var/db resizing into Tailor.
+* Add support for Sony QX10 and QX100 into the webOS Camera app.
