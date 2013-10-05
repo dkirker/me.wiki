@@ -49,3 +49,4 @@ Welcome to the me wiki!
 * Add support for Sony QX10 and QX100 into the webOS Camera app.
   * Use [SonyCamera.js](https://github.com/dkirker/SonyCamera.js)
 * Add service and app to configure, control, and monitor a Sony PWS: [Sony PWS Monitor](https://github.com/dkirker/sony-pws-monitor)
+* Add support for loading map themes to the Navit Maps app. [Navit Maps Hybrid](http://git.webos-internals.org/applications/navit/tree/?h=hybrid)
