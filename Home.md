@@ -1,4 +1,4 @@
-Welcome to the me wiki!
+Welcome to the me wiki! This is a list of all of my personal projects, things that I want to do, and just some cool bits about me.
 
 # Project ideas
 
