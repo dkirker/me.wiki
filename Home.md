@@ -44,9 +44,10 @@ Welcome to the me wiki! This is a list of all of my personal projects, things th
 * [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
 * freeTether persistence support: freetether will launch a dashboard window when exiting instead of disconnecting tethering.
 * Fix Package Tracker. FedEx does not work.
-  * Seems possible to get JSON data from https://www.fedex.com/trackingCal/track: [fedex.js](https://github.com/dkirker/webos-patches/blob/master/de.omoco.paketverfolgung/fedex.js)
+  * Seems possible to get JSON data from https://www.fedex.com/trackingCal/track: [FedEx, USPS](https://github.com/dkirker/webos-patches/blob/master/de.omoco.paketverfolgung/)
 * Add support for /var/db resizing into Tailor.
 * Add support for Sony QX10 and QX100 into the webOS Camera app.
   * Use [SonyCamera.js](https://github.com/dkirker/SonyCamera.js)
 * Add service and app to configure, control, and monitor a Sony PWS: [Sony PWS Monitor](https://github.com/dkirker/sony-pws-monitor)
 * Add support for loading map themes to the Navit Maps app. [Navit Maps Hybrid](http://git.webos-internals.org/applications/navit/tree/?h=hybrid)
+* Port doubango to webOS to support T-Mobile's new IMS based WiFi calling.
