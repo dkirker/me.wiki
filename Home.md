@@ -12,11 +12,12 @@ Welcome to the me wiki! This is a list of all of my personal projects, things th
  * Maybe even build a [RaspberryPi TV](http://blog.donaldderek.com/2013/06/build-your-own-google-tv-using-raspberrypi-nodejs-and-socket-io/)
 
 ## Mobile Computing
-* Improve MotoACTV to use as a smartwatch.
+* ~~Improve MotoACTV to use as a smartwatch.~~
  * AOSP [Device](https://github.com/dkirker/android_device_motorola_G2)
  * AOSP [Vendor](https://github.com/dkirker/android_vendor_motorola_G2)
  * [MotoACTV source](http://sourceforge.net/motorola/motoactv/home/Home/)
-* Put open webOS on MotoACTV
+* ~~Put open webOS on MotoACTV~~
+* Put open webOS on the [SmartQ Z Watch](http://en.smartdevice.com.cn/Products/Z-Watch/201309/26-237.html)
 * Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
  * Possible names
    * MoonDust
@@ -24,20 +25,21 @@ Welcome to the me wiki! This is a list of all of my personal projects, things th
 ### webOS
 * Integrate SmartThings
 * "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.) - [Chronos](https://github.com/dkirker/Chronos)
+ * Android (Z Watch, MotoACTV) support
  * Pebble support
- * MotoACTV support
  * MetaWatch support
+ * Call it Constellation
 * [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
 * [Linphone Synergy service](https://github.com/webos-internals/linphone) (move Linphone app to service)
-* Whatsapp Synergy service (move MojoWhatsapp to service)
+* Whatsapp Synergy service (move MojoWhatsup to service)
 * Better Google Voice Synergy integration
  * Support 2-step auth...
 * [Directed SmartStart app](https://github.com/dkirker/directed-smartstart)
 * [Tangram SmartDot](https://github.com/dkirker/Enyo-SmartDot)
 * app.net support in Project Macaw
-* CalDAV and [CardDAV](https://github.com/dkirker/webos-carddav) support
+* ~~CalDAV and [CardDAV](https://github.com/dkirker/webos-carddav) support~~
 * Add write support to [Synergy Milk](https://github.com/dkirker/SynergyMilk)
-* Port [Journey](https://github.com/dkirker/Journey) Path client to webOS
+* ~~Port [Journey](https://github.com/dkirker/Journey) Path client to webOS~~
 * Read and write [Instagram client](https://github.com/dkirker/instagrio)
 * Camera from the lock screen
 * Integration of the new Google Hangouts into Synergy
