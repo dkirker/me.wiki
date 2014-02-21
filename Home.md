@@ -3,7 +3,7 @@ Welcome to the me wiki! This is a list of all of my personal projects, things th
 # Project ideas
 
 ## Ubiquitous/Wearable Computing
-* Integrate FitBit with IFTTT
+* ~~Integrate FitBit with IFTTT~~
 
 ## Home Automation
 * Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake
