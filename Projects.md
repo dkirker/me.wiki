@@ -1,1 +1,56 @@
-placeholder
+# Project ideas
+
+## Ubiquitous/Wearable Computing
+* ~~Integrate FitBit with IFTTT~~ (FitBit and IFTTT did this!!)
+
+## Home Automation
+* Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake
+* BLE presence sensor -> voice recognition computer -> unlock Lockitron
+* [Google TV](https://code.google.com/p/google-tv-remote/) node.js module
+ * Maybe even build a [RaspberryPi TV](http://blog.donaldderek.com/2013/06/build-your-own-google-tv-using-raspberrypi-nodejs-and-socket-io/)
+
+## Mobile Computing
+* ~~Improve MotoACTV to use as a smartwatch.~~
+ * AOSP [Device](https://github.com/dkirker/android_device_motorola_G2)
+ * AOSP [Vendor](https://github.com/dkirker/android_vendor_motorola_G2)
+ * [MotoACTV source](http://sourceforge.net/motorola/motoactv/home/Home/)
+* ~~Put open webOS on MotoACTV~~
+* Put open webOS/LuneOS on the [SmartQ Z Watch](http://en.smartdevice.com.cn/Products/Z-Watch/201309/26-237.html)
+ * Ingenic has kernel sources. Try those.
+* Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
+ * Possible names
+   * MoonDust
+
+### webOS or LuneOS
+* Integrate SmartThings
+* "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.) - [Chronos](https://github.com/dkirker/Chronos)
+ * Android (Z Watch, MotoACTV) support
+ * LuneOS support
+ * Pebble support
+ * MetaWatch support
+ * Call it Constellation
+* [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
+* [Linphone Synergy service](https://github.com/webos-internals/linphone) (move Linphone app to service)
+* Whatsapp Synergy service (move MojoWhatsup to service)
+* ~~Better Google Voice Synergy integration~~ (Probably not going to be relevant much longer)
+ * Support 2-step auth...
+* [Directed SmartStart app](https://github.com/dkirker/directed-smartstart)
+* [Tangram SmartDot](https://github.com/dkirker/Enyo-SmartDot)
+* app.net support in Project Macaw
+* ~~CalDAV and [CardDAV](https://github.com/dkirker/webos-carddav) support~~ (The [LuneOS project](https://github.com/webOS-ports/org.webosports.service.contacts.carddav) supports legacy webOS!)
+* Add write support to [Synergy Milk](https://github.com/dkirker/SynergyMilk)
+* ~~Port [Journey](https://github.com/dkirker/Journey) Path client to webOS~~ (Not sure I want to invest in this.)
+* Read and write [Instagram client](https://github.com/dkirker/instagrio)
+* Camera from the lock screen
+* Integration of the new Google Hangouts into Synergy
+* [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
+* freeTether persistence support: freetether will launch a dashboard window when exiting instead of disconnecting tethering.
+* Fix Package Tracker. FedEx does not work.
+  * Seems possible to get JSON data from https://www.fedex.com/trackingCal/track: [FedEx, USPS](https://github.com/dkirker/webos-patches/blob/master/de.omoco.paketverfolgung/)
+  * DHL.de doesn't work
+* Add support for /var/db resizing into Tailor.
+* Add support for Sony QX10 and QX100 into the webOS Camera app.
+  * Use [SonyCamera.js](https://github.com/dkirker/SonyCamera.js)
+* Add service and app to configure, control, and monitor a Sony PWS: [Sony PWS Monitor](https://github.com/dkirker/sony-pws-monitor)
+* Add support for loading map themes to the Navit Maps app. [Navit Maps Hybrid](http://git.webos-internals.org/applications/navit/tree/?h=hybrid)
+* Port doubango to webOS to support T-Mobile's new IMS based WiFi calling.
