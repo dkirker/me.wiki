@@ -1,7 +1,21 @@
 These are some of my larger projects that have either matured, or received a lot of my attention. The projects from my [Projects](Projects) page tend to be small hacks or projects.
 
 # PalmOS
+## Universe (formerly WAPUniverse)
+[Universe-PalmOS](https://github.com/openmobl/Universe-PalmOS)
+[UniverseCore](https://github.com/openmobl/UniverseCore)
+[Atlas](https://github.com/openmobl/Atlas)
 
 # webOS
+## Universe
+[Universe-Mojo](https://github.com/openmobl/Universe-Mojo)
+
+## Project Macaw
+[Project Macaw](https://github.com/openmobl/phnx)
+
+## Media Share
+[Media Share](https://github.com/openmobl/MediaShare)
 
 # LuneOS
+## Universe
+[Universe](https://github.com/openmobl/Universe)
