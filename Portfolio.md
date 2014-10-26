@@ -3,7 +3,9 @@ These are some of my larger projects that have either matured, or received a lot
 # PalmOS
 ## Universe (formerly WAPUniverse)
 [Universe-PalmOS](https://github.com/openmobl/Universe-PalmOS)
+
 [UniverseCore](https://github.com/openmobl/UniverseCore)
+
 [Atlas](https://github.com/openmobl/Atlas)
 
 # webOS
