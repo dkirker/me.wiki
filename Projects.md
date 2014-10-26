@@ -34,6 +34,7 @@
 * Whatsapp Synergy service (move MojoWhatsup to service)
 * ~~Better Google Voice Synergy integration~~ (Probably not going to be relevant much longer)
  * Support 2-step auth...
+ * Eric Blade released sources for [synergv2](https://github.com/dkirker/synergv2)
 * [Directed SmartStart app](https://github.com/dkirker/directed-smartstart)
 * [Tangram SmartDot](https://github.com/dkirker/Enyo-SmartDot)
 * app.net support in Project Macaw
