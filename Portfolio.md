@@ -2,10 +2,13 @@ These are some of my larger projects that have either matured, or received a lot
 
 # PalmOS
 ## Universe (formerly WAPUniverse)
+### Universe, The Original
 [Universe-PalmOS](https://github.com/openmobl/Universe-PalmOS)
 
+### UniverseCore, A New Stab At A Browser Engine
 [UniverseCore](https://github.com/openmobl/UniverseCore)
 
+### Atlas, Universe Classic: The Re-Write
 [Atlas](https://github.com/openmobl/Atlas)
 
 # webOS
@@ -19,5 +22,5 @@ These are some of my larger projects that have either matured, or received a lot
 [Media Share](https://github.com/openmobl/MediaShare)
 
 # LuneOS
-## Universe
+## Universe, A Shot At Cross-Platform
 [Universe](https://github.com/openmobl/Universe)
