@@ -26,6 +26,13 @@
    * MoonDust
 
 ### webOS or LuneOS
+* Legacy Support
+ * Upgrade BrowserServer, redux
+ * Patch crash in mms-service
+ * Re-write mms-service
+ * Re-write Location Services
+  * Modular
+ * Implement Cloud Services API
 * Integrate SmartThings
 * "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.) - [Chronos](https://github.com/dkirker/Chronos)
  * Android (Z Watch, MotoACTV) support
