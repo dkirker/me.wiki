@@ -9,8 +9,8 @@
 
 ## Home Automation
 * Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake
-* BLE presence sensor -> voice recognition computer -> unlock Lockitron
-* [Google TV](https://code.google.com/p/google-tv-remote/) node.js module
+* ~~BLE presence sensor -> voice recognition computer -> unlock Lockitron~~
+* ~~[Google TV](https://code.google.com/p/google-tv-remote/) node.js module~~
  * Maybe even build a [RaspberryPi TV](http://blog.donaldderek.com/2013/06/build-your-own-google-tv-using-raspberrypi-nodejs-and-socket-io/)
 
 ## Mobile Computing
