@@ -21,6 +21,7 @@
 * ~~Put open webOS on MotoACTV~~
 * Put open webOS/LuneOS on the [SmartQ Z Watch](http://en.smartdevice.com.cn/Products/Z-Watch/201309/26-237.html)
  * Ingenic has kernel sources. Try those.
+* Put LuneOS on ASUS ZenWatch
 * Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
  * Possible names
    * MoonDust
