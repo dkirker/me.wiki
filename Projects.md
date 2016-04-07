@@ -34,6 +34,8 @@
  * Re-write Location Services
   * Modular
  * Implement Cloud Services API
+* Create an iMessage proxy to run on a Mac and provide an API endpoint or something
+ * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src
 * Integrate SmartThings
 * "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.) - [Chronos](https://github.com/dkirker/Chronos)
  * Android (Z Watch, MotoACTV) support
