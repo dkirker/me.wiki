@@ -36,6 +36,7 @@
  * Implement Cloud Services API
  * Fix freeTether
   * Also get up on LuneOS
+ * Remove wipe "feature" if mojodb is full
 * Create an iMessage proxy to run on a Mac and provide an API endpoint or something
  * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src
 * Integrate SmartThings
