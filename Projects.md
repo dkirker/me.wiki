@@ -39,8 +39,8 @@
  * Remove wipe "feature" if mojodb is full
  * Fix chatthreader
   * If conversation in com.palm.chatthread:1 is deleted but messages are still tagged in com.palm.message:1, then com.palm.chatthreader will get tied up forever. Do something with these messages.
-   * Either re-create a "ghost" conversation (that is closed) so user can re-delete
-   * Or delete messages
+    * Either re-create a "ghost" conversation (that is closed) so user can re-delete
+    * Or delete messages
   * Make sure messaging app properly deletes conversations (delete messages, then conversation on successful return of messages deletion)
 * Create an iMessage proxy to run on a Mac and provide an API endpoint or something
  * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src
