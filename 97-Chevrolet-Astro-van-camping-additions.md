@@ -21,7 +21,7 @@ This project will detail additions for using a 97 Chevrolet Astro for camper-lik
  * Phillips for footwell
 
 ## Drapery
-* Brass curtain rods
+* Brass rods (collapsable or able to mate for break-down/storage)
 * drapes (upholstery fabric? canvas?)
 
 ## Utilities
