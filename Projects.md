@@ -3,6 +3,7 @@
 ## Non-Tech
 * The Beginner's Guide To Using Your New Pocket Watch
  * A website that takes input about a watch (either a Make and serial number or specific attributes) and generates a print out pamphlet that can be included with a pocket watch sold online that describes the watch's features as well as includes instructions about how to operate the watch (safely). Something that can be folded up and wrapped around the watch with a rubber band. Basically, a "READ ME FIRST" or "Getting Started Guide" for a pocket watch.
+* 97 Chevrolet Astro van camping additions
 
 ## Ubiquitous/Wearable Computing
 * ~~Integrate FitBit with IFTTT~~ (FitBit and IFTTT did this!!)
