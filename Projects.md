@@ -66,7 +66,7 @@
   * Eric Blade released sources for [synergv2](https://github.com/dkirker/synergv2)
 * [Directed SmartStart app](https://github.com/dkirker/directed-smartstart)
 * [Tangram SmartDot](https://github.com/dkirker/Enyo-SmartDot)
-* app.net support in Project Macaw
+* ~~app.net support in Project Macaw~~
 * ~~CalDAV and [CardDAV](https://github.com/dkirker/webos-carddav) support~~ (The [LuneOS project](https://github.com/webOS-ports/org.webosports.service.contacts.carddav) supports legacy webOS!)
 * Add write support to [Synergy Milk](https://github.com/dkirker/SynergyMilk)
 * ~~Port [Journey](https://github.com/dkirker/Journey) Path client to webOS~~ (Not sure I want to invest in this.)
