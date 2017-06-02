@@ -24,8 +24,8 @@
  * Ingenic has kernel sources. Try those.
 * Put LuneOS on ASUS ZenWatch
 * Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
- * Possible names
-   * MoonDust
+  * Possible names
+    * MoonDust
 
 ### webOS or LuneOS
 * Legacy Support
