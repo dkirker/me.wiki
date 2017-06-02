@@ -34,7 +34,7 @@
 ### webOS or LuneOS
 * Legacy Support
   * Upgrade BrowserServer, redux
-  * Patch crash in mms-service
+  * ~~Patch crash in mms-service~~ Seems more effort than it is worth
   * Re-write mms-service
   * Re-write Location Services
     * Modular
