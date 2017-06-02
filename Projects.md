@@ -2,7 +2,7 @@
 
 ## Non-Tech
 * The Beginner's Guide To Using Your New Pocket Watch
- * A website that takes input about a watch (either a Make and serial number or specific attributes) and generates a print out pamphlet that can be included with a pocket watch sold online that describes the watch's features as well as includes instructions about how to operate the watch (safely). Something that can be folded up and wrapped around the watch with a rubber band. Basically, a "READ ME FIRST" or "Getting Started Guide" for a pocket watch.
+  * A website that takes input about a watch (either a Make and serial number or specific attributes) and generates a print out pamphlet that can be included with a pocket watch sold online that describes the watch's features as well as includes instructions about how to operate the watch (safely). Something that can be folded up and wrapped around the watch with a rubber band. Basically, a "READ ME FIRST" or "Getting Started Guide" for a pocket watch.
 * [97 Chevrolet Astro van camping additions](https://github.com/dkirker/me/wiki/97-Chevrolet-Astro-van-camping-additions)
 
 ## Ubiquitous/Wearable Computing
@@ -12,52 +12,58 @@
 * Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake
 * ~~BLE presence sensor -> voice recognition computer -> unlock Lockitron~~
 * ~~[Google TV](https://code.google.com/p/google-tv-remote/) node.js module~~
- * Maybe even build a [RaspberryPi TV](http://blog.donaldderek.com/2013/06/build-your-own-google-tv-using-raspberrypi-nodejs-and-socket-io/)
+  * Maybe even build a [RaspberryPi TV](http://blog.donaldderek.com/2013/06/build-your-own-google-tv-using-raspberrypi-nodejs-and-socket-io/)
 
 ## Mobile Computing
 * ~~Improve MotoACTV to use as a smartwatch.~~
- * AOSP [Device](https://github.com/dkirker/android_device_motorola_G2)
- * AOSP [Vendor](https://github.com/dkirker/android_vendor_motorola_G2)
- * [MotoACTV source](http://sourceforge.net/motorola/motoactv/home/Home/)
+  * AOSP [Device](https://github.com/dkirker/android_device_motorola_G2)
+  * AOSP [Vendor](https://github.com/dkirker/android_vendor_motorola_G2)
+  * [MotoACTV source](http://sourceforge.net/motorola/motoactv/home/Home/)
 * ~~Put open webOS on MotoACTV~~
 * Put open webOS/LuneOS on the [SmartQ Z Watch](http://en.smartdevice.com.cn/Products/Z-Watch/201309/26-237.html)
- * Ingenic has kernel sources. Try those.
+  * Ingenic has kernel sources. Try those.
 * Put LuneOS on ASUS ZenWatch
 * Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
-  * Possible names
-    * MoonDust
+   * Possible names
+     * MoonDust
+
+### Pebble
+* Local install of Directed Smart Start
+* Get SmartThings support working again
 
 ### webOS or LuneOS
 * Legacy Support
- * Upgrade BrowserServer, redux
- * Patch crash in mms-service
- * Re-write mms-service
- * Re-write Location Services
-   * Modular
- * Implement Cloud Services API
- * Fix freeTether
-   * Also get up on LuneOS
- * Remove wipe "feature" if mojodb is full
- * Fix chatthreader
-   * If conversation in com.palm.chatthread:1 is deleted but messages are still tagged in com.palm.message:1, then com.palm.chatthreader will get tied up forever. Do something with these messages.
-     * Either re-create a "ghost" conversation (that is closed) so user can re-delete
-     * Or delete messages
-   * Make sure messaging app properly deletes conversations (delete messages, then conversation on successful return of messages deletion)
+  * Upgrade BrowserServer, redux
+  * Patch crash in mms-service
+  * Re-write mms-service
+  * Re-write Location Services
+    * Modular
+  * Implement Cloud Services API
+  * Fix freeTether
+    * Also get up on LuneOS
+  * Remove wipe "feature" if mojodb is full
+  * Fix chatthreader
+    * If conversation in com.palm.chatthread:1 is deleted but messages are still tagged in com.palm.message:1, then com.palm.chatthreader will get tied up forever. Do something with these messages.
+      * Either re-create a "ghost" conversation (that is closed) so user can re-delete
+      * Or delete messages
+    * Make sure messaging app properly deletes conversations (delete messages, then conversation on successful return of messages deletion)
+    * Create patch to temp disable the readSync activity. This cuts back on a LOT of CPU load.
 * Create an iMessage proxy to run on a Mac and provide an API endpoint or something
- * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src
+  * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src
+* Proper Pebble support
 * Integrate SmartThings
 * "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.) - [Chronos](https://github.com/dkirker/Chronos)
- * Android (Z Watch, MotoACTV) support
- * LuneOS support
- * Pebble support
- * MetaWatch support
- * Call it Constellation
+  * Android (Z Watch, MotoACTV) support
+  * LuneOS support
+  * Pebble support
+  * ~~MetaWatch support~~
+  * Call it Constellation
 * [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
 * [Linphone Synergy service](https://github.com/webos-internals/linphone) (move Linphone app to service)
 * Whatsapp Synergy service (move MojoWhatsup to service)
 * ~~Better Google Voice Synergy integration~~ (Probably not going to be relevant much longer)
- * Support 2-step auth...
- * Eric Blade released sources for [synergv2](https://github.com/dkirker/synergv2)
+  * Support 2-step auth...
+  * Eric Blade released sources for [synergv2](https://github.com/dkirker/synergv2)
 * [Directed SmartStart app](https://github.com/dkirker/directed-smartstart)
 * [Tangram SmartDot](https://github.com/dkirker/Enyo-SmartDot)
 * app.net support in Project Macaw
@@ -69,7 +75,7 @@
 * ~~Integration of the new Google Hangouts into Synergy~~
 * [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
 * freeTether persistence support: freetether will launch a dashboard window when exiting instead of disconnecting tethering.
-* Fix Package Tracker. FedEx does not work.
+* Fix Package Tracker. ~~FedEx does not work.~~
   * Seems possible to get JSON data from https://www.fedex.com/trackingCal/track: [FedEx, USPS](https://github.com/dkirker/webos-patches/blob/master/de.omoco.paketverfolgung/)
   * DHL.de doesn't work
 * Add support for /var/db resizing into Tailor.
