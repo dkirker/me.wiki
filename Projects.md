@@ -47,7 +47,7 @@
     * freeTether persistence support: ~~freetether will launch a dashboard window when exiting instead of disconnecting tethering~~ use the freeTether service
       * Add patch for adding icon to top bar (i.e. hotspot mode icon)
       * Update [New Device Menu](https://github.com/dkirker/chroop-webos-patches/tree/master/New%20Device%20Menu) patch to allow controlling freeTether
-    * Fix freeTether's cleanup code
+    * Fix freeTether's cleanup code https://github.com/mobileteck/FreeTetherCleanup
   * Remove wipe "feature" if mojodb is full
   * Fix chatthreader
     * If conversation in com.palm.chatthread:1 is deleted but messages are still tagged in com.palm.message:1, then com.palm.chatthreader will get tied up forever. Do something with these messages.
