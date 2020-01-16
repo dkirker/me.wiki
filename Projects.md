@@ -65,6 +65,16 @@
       * Or delete messages
     * Make sure messaging app properly deletes conversations (delete messages, then conversation on successful return of messages deletion)
     * Create patch to temp disable the readSync activity. This cuts back on a LOT of CPU load.
+  * Update [New Device Menu](https://github.com/dkirker/chroop-webos-patches/tree/master/New%20Device%20Menu) with a horizontal top scroll menu
+    * "tab" modules for each sub-menu
+    * VPN tab, ModeSwitcher tab
+  * Update "Advanced System Menus - Today Menu" with new layout!
+  * Apply updates and fixes to ModeSwitcher
+    * xwTweaks module
+    * Ability to send custom launch params to apps when launching
+    * Fix service's "activityId not found" error... (Seems frequent)
+    * Patch the integration into the top-bar so that instead of adding a "+" to carrier string it adds a small icon
+  * Create a carrier logo patch!
 * Create an iMessage proxy to run on a Mac and provide an API endpoint or something
   * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src
 * Proper Pebble support
