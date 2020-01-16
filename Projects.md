@@ -107,4 +107,10 @@
   * Use db8 for storage
   * Support Just Type actions so you can start a tea timer just by typing the tea name
   * Close card with dashboard open (controls in dash)
-* ownCloud SMS support in webOS
+* ownCloud/NextCloud SMS support in webOS
+  * Service that watches com.palm.smsmessage:1 and com.palm.mmsmessage:1 for additions and sends to configured NextCloud server
+* An "account" that is a shell for pre-processing messages sent by notification services like USGS earthquake notifications or IncidentPage.net
+  * Have an account template that instigates a serve to install a watch in the messagingrouter with a regex format for the SMS
+  * Service receives re-routed SMS, properly handles and places in a db8 Kind that inherits from com.palm.message:1
+    * Allows for things like custom ringtones that would otherwise not be possible with each message coming from a different short code
+  * Have some pre-configured account templates for common services (USGS, IPN.net), or an advanced generic that accepts a filter
