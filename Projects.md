@@ -102,7 +102,7 @@
   * Use [SonyCamera.js](https://github.com/dkirker/SonyCamera.js)
 * Add service and app to configure, control, and monitor a Sony PWS: [Sony PWS Monitor](https://github.com/dkirker/sony-pws-monitor)
 * Add support for loading map themes to the Navit Maps app. [Navit Maps Hybrid](http://git.webos-internals.org/applications/navit/tree/?h=hybrid)
-* Port doubango to webOS to support T-Mobile's new IMS based WiFi calling.
+* Port doubango or some other IMS library to webOS to support T-Mobile's new IMS based WiFi calling.
 * Updates to webOS [Tea Timer](https://github.com/dkirker/webos-teatimer)
   * Use db8 for storage
   * Support Just Type actions so you can start a tea timer just by typing the tea name
