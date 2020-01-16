@@ -32,9 +32,19 @@
 * Get SmartThings support working again
 
 ### webOS or LuneOS
+* Create commit to fix "\r\r\n" in vCard creation for https://github.com/webOS-ports/org.webosports.service.contacts.carddav/blob/webOS-ports/webOS-OSE/service/javascript/utils/vCardWriter.js#L17
+* VVM service!
+  * Uses OMTP VVM spec (v1.3) for SMS registration/provisioning/unregistration/notification and IMAP retrieval http://www.omtp.org/OMTP_VVM_Specification_v1_3_Final.pdf
+  * Fork mojomail-imap and fix to support the response from T-Mobile's VVM IMAP server as well as add other aspects of OMTP VVM that is incompatible with the com.palm.email flow
 * Legacy Support
+  * Create patch for borked phone number handling (sending SMS to a short code causes zip code to be applied; msg from short code sometimes gets matched to longer number by linker)
+    * Put fix in https://github.com/webOS-ports/loadable-frameworks/tree/webOS-ports/master/globalization if it is needed there
   * Upgrade BrowserServer, redux
   * ~~Patch crash in mms-service~~ Seems more effort than it is worth
+    * Was able to patch libmojocore (though I needed to upgrade luna-mojodb but have not tried that), but T-Mobile sends use the address incorrectly in the push SMS, so we either have to:
+      * ~~de-code and re-encode the MMS push SMS so that mms-service handles it correctly (a lot of effort)~~
+      * de-code the MMS push SMS and create the proper mojodb record to kick off the download by mms-service (less effort, would be a step towards a re-write of mms-service)
+      * re-write mms-service (unknown compatibility with other carriers)
   * Re-write mms-service
   * Re-write Location Services
     * Modular
