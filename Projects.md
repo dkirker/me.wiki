@@ -39,8 +39,15 @@
   * Re-write Location Services
     * Modular
   * Implement Cloud Services API
+  * Update OpenSSL
+    * https://forums.webosnation.com/webos-discussion-lounge/332279-end-support-tls-1-0-1-1-problem-3.html
+    * Create repo and include patches and note submission/tags for dependencies
   * Fix freeTether
     * Also get up on LuneOS
+    * freeTether persistence support: ~~freetether will launch a dashboard window when exiting instead of disconnecting tethering~~ use the freeTether service
+      * Add patch for adding icon to top bar (i.e. hotspot mode icon)
+      * Update [New Device Menu](https://github.com/dkirker/chroop-webos-patches/tree/master/New%20Device%20Menu) patch to allow controlling freeTether
+    * Fix freeTether's cleanup code
   * Remove wipe "feature" if mojodb is full
   * Fix chatthreader
     * If conversation in com.palm.chatthread:1 is deleted but messages are still tagged in com.palm.message:1, then com.palm.chatthreader will get tied up forever. Do something with these messages.
@@ -74,8 +81,8 @@
 * Camera from the lock screen
 * ~~Integration of the new Google Hangouts into Synergy~~
 * [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
-* freeTether persistence support: freetether will launch a dashboard window when exiting instead of disconnecting tethering.
 * Fix Package Tracker. ~~FedEx does not work.~~
+  * Ongoing
   * DHL.de doesn't work
   * Get server side code, integrate with ownCloud
   * Use db8
