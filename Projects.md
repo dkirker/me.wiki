@@ -15,17 +15,7 @@
   * Maybe even build a [RaspberryPi TV](http://blog.donaldderek.com/2013/06/build-your-own-google-tv-using-raspberrypi-nodejs-and-socket-io/)
 
 ## Mobile Computing
-* ~~Improve MotoACTV to use as a smartwatch.~~
-  * AOSP [Device](https://github.com/dkirker/android_device_motorola_G2)
-  * AOSP [Vendor](https://github.com/dkirker/android_vendor_motorola_G2)
-  * [MotoACTV source](http://sourceforge.net/motorola/motoactv/home/Home/)
-* ~~Put open webOS on MotoACTV~~
-* Put open webOS/LuneOS on the [SmartQ Z Watch](http://en.smartdevice.com.cn/Products/Z-Watch/201309/26-237.html)
-  * Ingenic has kernel sources. Try those.
-* Put LuneOS on ASUS ZenWatch
 * Enyo2 "Heritage" theme (based on Heritage theme from Enyo1)
-   * Possible names
-     * MoonDust
 
 ### Pebble
 * Local install of Directed Smart Start
