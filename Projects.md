@@ -1,5 +1,10 @@
 # Project ideas
 
+
+# Old project ideas
+
+Most of these are no longer projects I am working on, or have shelved indefinitely.
+
 ## Non-Tech
 * The Beginner's Guide To Using Your New Pocket Watch
   * A website that takes input about a watch (either a Make and serial number or specific attributes) and generates a print out pamphlet that can be included with a pocket watch sold online that describes the watch's features as well as includes instructions about how to operate the watch (safely). Something that can be folded up and wrapped around the watch with a rubber band. Basically, a "READ ME FIRST" or "Getting Started Guide" for a pocket watch.
@@ -9,7 +14,7 @@
 * ~~Integrate FitBit with IFTTT~~ (FitBit and IFTTT did this!!)
 
 ## Home Automation
-* Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake
+* ~~Integrate FitBit IFTTT with SmartThings to set off coffee maker during work days when I wake~~
 * ~~BLE presence sensor -> voice recognition computer -> unlock Lockitron~~
 * ~~[Google TV](https://code.google.com/p/google-tv-remote/) node.js module~~
   * Maybe even build a [RaspberryPi TV](http://blog.donaldderek.com/2013/06/build-your-own-google-tv-using-raspberrypi-nodejs-and-socket-io/)
@@ -29,7 +34,7 @@
 * Legacy Support
   * Create patch for borked phone number handling (sending SMS to a short code causes zip code to be applied; msg from short code sometimes gets matched to longer number by linker)
     * Put fix in https://github.com/webOS-ports/loadable-frameworks/tree/webOS-ports/master/globalization if it is needed there
-  * Upgrade BrowserServer, redux
+  * ~~Upgrade BrowserServer, redux~~
   * ~~Patch crash in mms-service~~ Seems more effort than it is worth
     * Was able to patch libmojocore (though I needed to upgrade luna-mojodb but have not tried that), but T-Mobile sends use the address incorrectly in the push SMS, so we either have to:
       * ~~de-code and re-encode the MMS push SMS so that mms-service handles it correctly (a lot of effort)~~
@@ -65,10 +70,10 @@
     * Fix service's "activityId not found" error... (Seems frequent)
     * Patch the integration into the top-bar so that instead of adding a "+" to carrier string it adds a small icon
   * Create a carrier logo patch!
-* Create an iMessage proxy to run on a Mac and provide an API endpoint or something
-  * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src
+* ~~Create an iMessage proxy to run on a Mac and provide an API endpoint or something
+  * Could use AppleScript like here https://github.com/lazerwalker/hubot-imessage/tree/master/src~~
 * Proper Pebble support
-* Integrate SmartThings
+* ~~Integrate SmartThings~~
 * "Ubiquity" notifications (push webOS notifications to a watch, Growl, etc.) - [Chronos](https://github.com/dkirker/Chronos)
   * Android (Z Watch, MotoACTV) support
   * LuneOS support
@@ -77,7 +82,7 @@
   * Call it Constellation
 * [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
 * [Linphone Synergy service](https://github.com/webos-internals/linphone) (move Linphone app to service)
-* Whatsapp Synergy service (move MojoWhatsup to service)
+* ~~Whatsapp Synergy service (move MojoWhatsup to service)~~
 * ~~Better Google Voice Synergy integration~~ (Probably not going to be relevant much longer)
   * Support 2-step auth...
   * Eric Blade released sources for [synergv2](https://github.com/dkirker/synergv2)
@@ -87,7 +92,7 @@
 * ~~CalDAV and [CardDAV](https://github.com/dkirker/webos-carddav) support~~ (The [LuneOS project](https://github.com/webOS-ports/org.webosports.service.contacts.carddav) supports legacy webOS!)
 * Add write support to [Synergy Milk](https://github.com/dkirker/SynergyMilk)
 * ~~Port [Journey](https://github.com/dkirker/Journey) Path client to webOS~~ (Not sure I want to invest in this.)
-* Read and write [Instagram client](https://github.com/dkirker/instagrio)
+* ~~Read and write [Instagram client](https://github.com/dkirker/instagrio)~~
 * Camera from the lock screen
 * ~~Integration of the new Google Hangouts into Synergy~~
 * [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
@@ -100,7 +105,7 @@
 * Add support for /var/db resizing into Tailor.
 * Add support for Sony QX10 and QX100 into the webOS Camera app.
   * Use [SonyCamera.js](https://github.com/dkirker/SonyCamera.js)
-* Add service and app to configure, control, and monitor a Sony PWS: [Sony PWS Monitor](https://github.com/dkirker/sony-pws-monitor)
+* ~~Add service and app to configure, control, and monitor a Sony PWS: [Sony PWS Monitor](https://github.com/dkirker/sony-pws-monitor)~~
 * Add support for loading map themes to the Navit Maps app. [Navit Maps Hybrid](http://git.webos-internals.org/applications/navit/tree/?h=hybrid)
 * Port doubango or some other IMS library to webOS to support T-Mobile's new IMS based WiFi calling.
 * Updates to webOS [Tea Timer](https://github.com/dkirker/webos-teatimer)
