@@ -128,7 +128,7 @@ Most of these are no longer projects I am working on, or have shelved indefinite
 * Camera from the lock screen
 * ~~Integration of the new Google Hangouts into Synergy~~
 * [Conductor](https://github.com/dkirker/Conductor) - EnyoJS app with schedule, radio feed, Twitter feed, real-time updates, and other train and Peninsula Commute Corridor information (signal information, etc.). Amtrak hoped for the future.
-* Fix Package Tracker. ~~FedEx does not work.~~
+* Fix [Package Tracker](https://github.com/dkirker/webos-app_de.omoco.paketverfolgung). ~~FedEx does not work.~~
   * Ongoing
   * DHL.de doesn't work
   * Get server side code, integrate with ownCloud
