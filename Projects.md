@@ -12,6 +12,15 @@
 * PTT Driver
   * Bluetooth and multi-protocol driver system for Push-To-Talk remote speaker mics and buttons
   * https://github.com/dkirker/pttdriver
+* Mumblestream
+  * Alsa/PulseAudio to Mumble streaming client
+    * Adding UDP multicast support
+  * https://github.com/dkirker/mumblestream
+* op25
+  * Python and GNU Radio based p25 radio streamer (supporting analog and various DMR protocols)
+  * https://github.com/dkirker/op25
+    * osmocom_nxdn branch -- Bring in NXDN code from osmocom (support for listening to SMART Sonoma-Marin Area Rail Transit)
+    * js_graph branch -- JS graphing addition
 
 # Project ideas
 
