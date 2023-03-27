@@ -1,5 +1,7 @@
 # Project ideas
 
+## Non-Tech
+* [97 Chevrolet Astro van camping additions](https://github.com/dkirker/me/wiki/97-Chevrolet-Astro-van-camping-additions)
 
 # Old project ideas
 
