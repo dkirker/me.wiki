@@ -9,10 +9,7 @@ This project will detail additions for using a 97 Chevrolet Astro for camper-lik
 * Inverter
 
 ## Network
-* T-Mobile SyncUp DRIVE
- * Create webOS Synergy service for Mojio and Directed SmartStart
-* GL-AR300M router
-* SmartThings hub B-)
+
 
 ## Lighting
 * 194/168 LED bulbs
