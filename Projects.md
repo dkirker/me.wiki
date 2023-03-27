@@ -2,14 +2,14 @@
 
 ## Android PTToC/RoIP work
 * Mumla
-** Mumble client for Android
-** https://gitlab.com/dkirker/mumla
+  * Mumble client for Android
+  * https://gitlab.com/dkirker/mumla
 * Humla
-** Mumble library for Android)
-** https://gitlab.com/dkirker/humla
+  * Mumble library for Android)
+  * https://gitlab.com/dkirker/humla
 * PTT Driver
-** Bluetooth and multi-protocol driver system for Push-To-Talk remote speaker mics and buttons
-** https://github.com/dkirker/pttdriver
+  * Bluetooth and multi-protocol driver system for Push-To-Talk remote speaker mics and buttons
+  * https://github.com/dkirker/pttdriver
 
 # Project ideas
 
