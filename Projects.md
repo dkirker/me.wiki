@@ -112,7 +112,7 @@ Most of these are no longer projects I am working on, or have shelved indefinite
   * Pebble support
   * ~~MetaWatch support~~
   * Call it Constellation
-* [Bluetooth OBEX push/receive](https://github.com/dkirker/webOS-Bluetooth-OBEX)
+* [Bluetooth OPP push/receive](https://github.com/dkirker/webOS-Bluetooth-OPP)
 * [Linphone Synergy service](https://github.com/webos-internals/linphone) (move Linphone app to service)
 * ~~Whatsapp Synergy service (move MojoWhatsup to service)~~
 * ~~Better Google Voice Synergy integration~~ (Probably not going to be relevant much longer)
