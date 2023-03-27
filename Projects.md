@@ -24,6 +24,12 @@
 
 # Project ideas
 
+## Home Automation
+### Home Assistant
+* Migrate Rainforest Eagle integration to use a websocket to an add-on service that receives data pushed from the Rainforest Eagle device using their cloud API
+* Maybe re-work SmartRent integration to break individual devices out (instead of just having on SmartRent device with different entities)
+* Add name.com support to LetsEncrypt add-on
+
 ## Non-Tech
 * [97 Chevrolet Astro van camping additions](https://github.com/dkirker/me/wiki/97-Chevrolet-Astro-van-camping-additions)
 
