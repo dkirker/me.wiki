@@ -4,17 +4,17 @@
 * Mumla
   * Mumble client for Android
   * https://gitlab.com/dkirker/mumla
-    * Current work in development branch
+    * Current work in development branch -> https://gitlab.com/dkirker/mumla/-/tree/development?ref_type=heads
 * Humla
   * Mumble library for Android)
   * https://gitlab.com/dkirker/humla
-    * Current work in development branch
+    * Current work in development branch -> https://gitlab.com/dkirker/humla/-/tree/development?ref_type=heads
 * PTT Driver
   * Bluetooth and multi-protocol driver system for Push-To-Talk remote speaker mics and buttons
   * https://github.com/dkirker/pttdriver
 * Mumblestream
   * Alsa/PulseAudio to Mumble streaming client
-    * Adding UDP multicast support
+    * Adding UDP multicast receiving support
   * https://github.com/dkirker/mumblestream
 * op25
   * Python and GNU Radio based p25 radio streamer (supporting analog and various DMR protocols)
@@ -23,6 +23,12 @@
     * js_graph branch -- JS graphing addition
 
 # Project ideas
+
+## Radio/RoIP/PTToC
+### op25
+* Add direct integration to Mumble support
+  * Will allow mapping trunked talkgroups to Mumble channels (even grouping multiple talkgroups to map to one channel)
+  * op25 -> Mumble for now, eventually Mumble -> op25 audio
 
 ## Home Automation
 ### Home Assistant
