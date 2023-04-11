@@ -21,6 +21,10 @@
   * https://github.com/dkirker/op25
     * osmocom_nxdn branch -- Bring in NXDN code from osmocom (support for listening to SMART Sonoma-Marin Area Rail Transit)
     * js_graph branch -- JS graphing addition
+* mumble-web
+  * HTML5 Mumble web client using WebRTC
+  * https://github.com/dkirker/mumble-web
+    * Code updates pending push
 
 # Project ideas
 
