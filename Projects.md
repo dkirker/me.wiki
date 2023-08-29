@@ -26,6 +26,22 @@
   * HTML5 Mumble web client using WebRTC
   * https://github.com/dkirker/mumble-web
     * Code updates pending push
+* copcast-android
+  * Android body cam application that integrates with copcast-server and copcast-admin
+  * https://github.com/dkirker/copcast-android
+    * master branch -- Contains modernization, AndroidX usage, upgrade to Camera API v2
+* copcast-server
+  * Server that facilitates video and incident reports from the CopCast Android application
+  * https://github.com/dkirker/copcast-server
+    * webrecorder branch
+* copcast-admin
+  * Admin interface for the Copcast Server
+  * https://github.com/dkirker/copcast-admin
+    * webrecorder branch
+
+## AOSP
+
+Projects for modifications for TrebleDroid GSI for Unihertz Titan/Titan Pocket devices coming soon
 
 # Project ideas
 
